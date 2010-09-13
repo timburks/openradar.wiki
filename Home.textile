@@ -2,10 +2,7 @@ Welcome to the open-radar wiki!
 
 Wish List
 
-# RSS feeds
-
-# better sorting
-
-# searching by keyword
-
-# commenting
+* RSS feeds
+* better sorting
+* searching by keyword
+* commenting
