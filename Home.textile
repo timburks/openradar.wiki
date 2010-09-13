@@ -10,5 +10,6 @@ Wish List (please annotate your additions in case I need to follow up with quest
 * searching by keyword
 * commenting
 * sorting of radars on My Radars page
+* submission of Apple crash reports
 
 [tracker]http://open-radar.lighthouseapp.com/
