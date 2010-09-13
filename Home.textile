@@ -7,3 +7,5 @@ Wish List
 * better sorting
 * searching by keyword
 * commenting
+* searching by radar ID (how else do I write a rdar: URL handler?)
+* originated date field
