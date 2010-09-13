@@ -3,6 +3,7 @@ Welcome to the open-radar wiki!
 Wish List
 
 * RSS feeds
+* Twitter feed
 * better sorting
 * searching by keyword
 * commenting
