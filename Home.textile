@@ -9,7 +9,6 @@ Wish List (please annotate your additions in case I need to follow up with quest
 * better sorting
 * searching by keyword
 * commenting
-* searching by radar ID (how else do I write a rdar: URL handler?)
 * originated date field
 * classification field
 * sorting of radars on My Radars page
