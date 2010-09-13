@@ -6,7 +6,7 @@ Wish List (please annotate your additions in case I need to follow up with quest
 
 * RSS feeds
 * Twitter feed
-* better sorting (sorting on various attributes in Radars)
+* better sorting (sorting on various attributes in Radars, e.g. by submission date)
 * searching by keyword
 * commenting
 * sorting of radars on My Radars page
