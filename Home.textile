@@ -1,5 +1,7 @@
 Welcome to the open-radar wiki!
 
+"Bug tracker":tracker (heh)
+
 Wish List (please annotate your additions in case I need to follow up with questions)
 
 * RSS feeds
@@ -11,3 +13,5 @@ Wish List (please annotate your additions in case I need to follow up with quest
 * originated date field
 * classification field
 * sorting of radars on My Radars page
+
+[tracker]http://open-radar.lighthouseapp.com/
