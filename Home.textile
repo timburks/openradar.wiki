@@ -1,6 +1,6 @@
 Welcome to the open-radar wiki!
 
-Wish List
+Wish List (please annotate your additions in case I need to follow up with questions)
 
 * RSS feeds
 * Twitter feed
