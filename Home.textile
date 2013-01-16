@@ -15,5 +15,6 @@ Wish List (please annotate your additions in case I need to follow up with quest
 * per-user views and statistics
 * user-generated moderation (upmods) and flagging (for potential NDA problems)
 * <i>screen-scraping of bug summary from Apple Bug Reporter to create a submission</i>
+* tagging of bugs and tag tracking
 
 [tracker]http://open-radar.lighthouseapp.com/
